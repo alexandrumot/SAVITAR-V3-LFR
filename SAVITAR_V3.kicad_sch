@@ -1,0 +1,168 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f6d97783-3721-4b78-8f0f-ed81f34e7161")
+	(paper "User" 132.08 127)
+	(lib_symbols)
+	(text "FFC/FPC Cable "
+		(exclude_from_sim no)
+		(at 67.31 48.26 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+		)
+		(uuid "a3db9934-d3b1-4963-9ec5-2cbc8cb70be6")
+	)
+	(polyline
+		(pts
+			(xy 49.784 53.594) (xy 46.482 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f075318-4c5a-4c1f-b273-b3279a60013d")
+	)
+	(polyline
+		(pts
+			(xy 49.784 46.736) (xy 46.482 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8974f259-9b00-42a6-a715-3355583a1fda")
+	)
+	(polyline
+		(pts
+			(xy 81.534 46.482) (xy 84.836 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "992c94a8-3524-4954-8cbc-0a749bef5b72")
+	)
+	(polyline
+		(pts
+			(xy 81.534 53.34) (xy 84.836 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6a2c40f-31f1-41dc-bd6a-d6d1c8bfef40")
+	)
+	(polyline
+		(pts
+			(xy 46.482 50.038) (xy 84.836 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef2f079-882c-468e-bdae-7c93ed1584c6")
+	)
+	(sheet
+		(at 25.4 39.37)
+		(size 19.05 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c16c02dc-523d-461d-bb67-ac432d665908")
+		(property "Sheetname" "MAIN BOARD"
+			(at 25.4 38.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 25.4 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SAVITAR_V3"
+				(path "/f6d97783-3721-4b78-8f0f-ed81f34e7161"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 39.37)
+		(size 17.78 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e84093f3-7daf-47f9-beee-2a07e86aef91")
+		(property "Sheetname" "SENSOR ARRAY"
+			(at 86.36 38.6584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SENSOR_ARRAY.kicad_sch"
+			(at 86.36 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SAVITAR_V3"
+				(path "/f6d97783-3721-4b78-8f0f-ed81f34e7161"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

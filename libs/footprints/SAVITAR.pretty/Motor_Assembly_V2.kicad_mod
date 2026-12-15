@@ -1,0 +1,123 @@
+(footprint "Motor_Assembly_V2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.5 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aacbf4b3-48ce-4d19-8bcc-d0eed2c5d268")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Motor_Assembly_V2"
+		(at 0.5 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "33609434-a278-47ab-a62c-cd4d3a557779")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aaf8bf07-b3b2-4076-8ea0-c61116cc8f57")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b3fa06be-37cf-4ba4-be9d-d84d3b16a978")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0.5 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "dc222e43-d46c-4d4f-a081-45cfc297e5e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -4.5 7 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4513ed4d-378b-4f07-a69c-f5df6b85b085")
+	)
+	(pad "" np_thru_hole circle
+		(at 4.5 -7 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "919a3933-99c8-4ae8-a319-a5369b9468b6")
+	)
+	(pad "1" thru_hole circle
+		(at 4.5 7 90)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1b5e71c9-7d89-4bb5-b166-2a69977042dc")
+	)
+	(pad "2" thru_hole circle
+		(at -4.5 -7 90)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8a030988-fd57-4639-bc1f-3c790707ef0a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/Roata_JS2622.stp"
+		(offset
+			(xyz 11.5 4 6.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -0)
+		)
+	)
+	(model "${KIPRJMOD}/models/Gearmotor/V2 Neon/gearmotor_housing_assembly_L.step"
+		(offset
+			(xyz 2 -1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

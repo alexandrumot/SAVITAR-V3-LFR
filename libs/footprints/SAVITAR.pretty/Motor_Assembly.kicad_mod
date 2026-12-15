@@ -1,0 +1,147 @@
+(footprint "Motor_Assembly"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "eced5217-271b-4b90-8138-3f8b2cdb7a0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Motor_Assembly"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "20895ff7-0e48-451a-be98-a424fc79644a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26133791-a4c7-48ac-b0a8-4fc20fa81224")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56ed7c03-3c2c-4587-a9d8-b0dfc6b35c67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "68acf44b-f4d7-4b80-acd0-80c8f17865ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -2.4 5.6)
+		(size 1.5 1.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5e51f4c8-e990-4b09-b335-63e2a995d267")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.6 -5.9)
+		(size 1.5 1.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a10ee0cb-fbf7-485c-a4fe-c3efc44bdc8b")
+	)
+	(pad "1" thru_hole circle
+		(at -2.4 -5.9)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "acc7fa54-1791-4e79-957e-d0899f305dd2")
+	)
+	(pad "2" thru_hole circle
+		(at 2.6 5.6)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8f1d2941-150a-48ac-b3c6-4f0b87f95dd6")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/gearmotor_module_assembly_inline_rev2.step"
+		(hide yes)
+		(offset
+			(xyz 9.9 0.2 -0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KIPRJMOD}/models/gearmotor_module_assembly_inline_rev3.step"
+		(hide yes)
+		(offset
+			(xyz 10 0.3 -0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KIPRJMOD}/models/Roata_JS2622.stp"
+		(offset
+			(xyz 13 4.5 8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -0)
+		)
+	)
+	(model "${KIPRJMOD}/models/gearmotor_module_assembly_inline_M2c.step"
+		(offset
+			(xyz 5 -1.2 -0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

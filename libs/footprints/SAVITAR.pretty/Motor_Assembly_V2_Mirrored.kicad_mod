@@ -1,0 +1,147 @@
+(footprint "Motor_Assembly_V2_Mirrored"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.5 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0ecf5665-cbb2-45a1-89eb-0a888d8de722")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Motor_Assembly_V2_Mirrored"
+		(at 0.5 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "abb9eff8-7235-4a65-a388-c8650deb9580")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "50996809-98e1-413e-89d4-6caeac9af5c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 9.9 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d667107c-a1da-4a10-b38b-5fc50b9a4f72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0.5 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "50d4c5e8-82c2-4ecb-946a-6ba0fefe3eae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(point
+		(at -4.5 -7)
+		(size 1)
+		(layer "F.SilkS")
+		(uuid "8b52d6cd-8f6a-4cc8-8958-5d001e03f7a6")
+	)
+	(point
+		(at -4.5 7)
+		(size 1)
+		(layer "F.SilkS")
+		(uuid "2184f291-28b7-4177-ae0e-02047068e3f0")
+	)
+	(point
+		(at 4.5 -7)
+		(size 1)
+		(layer "F.SilkS")
+		(uuid "f726ace3-7bb5-4a80-bf3a-e8c619b65be5")
+	)
+	(point
+		(at 4.5 7)
+		(size 1)
+		(layer "F.SilkS")
+		(uuid "e30db77f-7d60-4e84-bb95-6d12d204d415")
+	)
+	(pad "" np_thru_hole circle
+		(at -4.5 -7 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6f40ec88-1203-4541-8e18-8f3d5795b880")
+	)
+	(pad "" np_thru_hole circle
+		(at 4.5 7 90)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0ae29486-7094-4d9d-a22a-d9a9d8166c50")
+	)
+	(pad "1" thru_hole circle
+		(at -4.5 7 90)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5770900b-97a1-4fab-8938-fed10e0fa373")
+	)
+	(pad "2" thru_hole circle
+		(at 4.5 -7 90)
+		(size 3.2 3.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a771f90d-0916-426d-9b7a-8bd0a6ea8034")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/Roata_JS2622.stp"
+		(offset
+			(xyz 11.5 -4 6.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -0)
+		)
+	)
+	(model "${KIPRJMOD}/models/Gearmotor/V2 Neon/gearmotor_housing_assembly_R.step"
+		(offset
+			(xyz 2 1.4 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)
